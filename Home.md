@@ -26,3 +26,7 @@ Postgres
 For Figma wireframe (work-in-progress): [https://www.figma.com/file/vWArey6IQjcZB89QvAd2rK/Untitled?type=whiteboard&node-id=0%3A1&t=iZCSRY6RBTuCSSfd-1](https://www.figma.com/file/vWArey6IQjcZB89QvAd2rK/Untitled?type=whiteboard&node-id=0%3A1&t=iZCSRY6RBTuCSSfd-1)
 
 For inspiration of wireframe: ![image](https://github.com/gschool-blue-ocean/admissions-hub-20/assets/75066470/91f42e58-dd4e-4b62-ac5b-7715963cd788)
+
+## Useful resources
+
+[Playwright best practices](https://playwright.dev/docs/best-practices)
